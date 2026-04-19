@@ -64,7 +64,7 @@ class WelcomeScreen extends StatelessWidget {
                 Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => const MyProfile(), // ✅ Navigasi ke profil
+                    builder: (context) => const MyProfile(),
                   ),
                 );
               },
